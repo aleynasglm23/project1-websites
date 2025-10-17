@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Aleyna Saglam | Home</title>
+
+    <link href="favicon.ico" rel="icon" type="image/x-icon" />
+  </head>
+  <style>
+    .Aleyna {
+      width: 200px;
+      margin: 20px;
+      border: 0;
+      text-align: left;
+      left: 50%;
+    }
+
+    nav {
+      display: flex;
+      gap: 10px;
+      background-color: rgba(16, 123, 186, 0.856);
+      padding: 10px;
+      color: white;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: rgb(180, 182, 182);
+    }
+
+    nav a {
+      color: white;
+    }
+    nav a:hover {
+      color: rgb(2, 1, 30);
+    }
+
+    h1 {
+      margin-top: 10px;
+    }
+
+    .knop {
+      display: inline-block;
+      background-color: #1a3f8b;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 25px;
+      margin: 10px;
+      text-decoration: none;
+    }
+
+    .knop.secundair:hover {
+      background-color: #041f50;
+    }
+
+    .knop:hover {
+      background-color: #041f50;
+    }
+    @media (max-width: 700px) {
+      .blok {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+  <body>
+    <header>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="cv.html">CV</a>
+        <a href="ervaring.html">Ervaring</a>
+        <a href="overmij.html">Over mij</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <h1>Aleyna Saglam</h1>
+    </header>
+
+    <section class="intro">
+      <img
+        class="Aleyna"
+        src="eigen foto.jfif"
+        alt="Foto van Aleyna"
+        class="profiel-foto"
+      />
+      <p>
+        Ik ben Aleyna Saglam, student Graduaat Programmeren aan Thomas More. Via
+        deze website stel ik mezelf graag voor aan toekomstige werkgevers en
+        professionals uit de IT-sector. Ik combineer een analytische aanpak met
+        een creatieve mindset. Tijdens mijn studies leer ik programmeren,
+        samenwerken en probleemoplossend denken; vaardigheden die ik graag
+        verder wil ontwikkelen in een professionele omgeving. Mijn ambitie is om
+        een betrouwbare en betrokken medewerker te worden die met passie
+        bijdraagt aan innovatieve projecten.
+      </p>
+      <a href="cv.html" class="knop">CV bekijken</a>
+      <a href="contact.html" class="knop secundair">Neem contact op</a>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 aleynaa.be</p>
+    </footer>
+  </body>
+</html>
